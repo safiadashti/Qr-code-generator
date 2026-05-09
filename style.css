@@ -6,7 +6,7 @@ body {
     margin: 0;
     padding: 0 20px;
   transition: background-color 1s;
-background-image: linear-gradient( #BAEFFF, #1B6572);
+background-image: linear-gradient( to right, #9FA5D5, #07D0A4);
 }
 .box{
     text-align: center;
