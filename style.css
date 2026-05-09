@@ -21,7 +21,7 @@ background-image: linear-gradient( to right, #9FA5D5, #07D0A4);
    flex-direction: column ;
    justify-content: center;
    align-items: center;
-   animation: fadeIn 1.2s ease-out forwards;
+animation: fadeIn 1.2s ease-out forwards;
 }
 @keyframes fadeIn {
     from {
@@ -85,7 +85,7 @@ button {
 }
 
 button:hover {
-   background: #164E7E;
+   background:  #164E7E;
     color: white;
 }
 #qrBox{
